@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四平台内容复盘 · 示例周期</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f5f7;color:#1a1d23;line-height:1.72;padding:28px 18px 90px;-webkit-font-smoothing:antialiased;}
+.wrap{max-width:1180px;margin:0 auto;}
+h1{font-size:26px;font-weight:800;letter-spacing:-.6px;}
+h1 small{display:block;font-size:13px;font-weight:400;color:#8a919e;margin-top:6px;}
+.top{background:#fff;border-radius:14px;padding:26px 30px;border:1px solid #e8eaee;margin-bottom:16px;}
+.top .meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:#6b7280;}
+.top .meta b{color:#ff6b1a;}
+.summary{margin-top:16px;padding-top:14px;border-top:1px dashed #eef0f3;font-size:13.5px;color:#4b5563;}
+.summary b{color:#1a1d23;}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px;}
+.kpi{background:#fff;border:1px solid #e8eaee;border-radius:12px;padding:17px 18px;}
+.kpi .lab{font-size:11.5px;color:#8a919e;font-weight:700;letter-spacing:.3px;}
+.kpi .val{font-size:25px;font-weight:800;letter-spacing:-1px;margin-top:5px;}
+.kpi .dim{font-size:11.5px;color:#9aa1ad;margin-top:5px;line-height:1.55;}
+.kpi .dim b{color:#4b5563;}
+.orange{color:#ff6b1a;} .red{color:#dc2626;} .green{color:#059669;} .gray{color:#6b7280;}
+.card{background:#fff;border:1px solid #e8eaee;border-radius:14px;padding:24px 28px;margin-bottom:16px;}
+.card>h2{font-size:17.5px;font-weight:800;margin-bottom:6px;display:flex;align-items:center;gap:9px;}
+.card>h2 .bar{width:4px;height:18px;background:#ff6b1a;border-radius:2px;flex:none;}
+.card>.desc{font-size:13px;color:#6b7280;margin-bottom:18px;}
+.concl{display:flex;gap:14px;padding:16px 0;border-bottom:1px dashed #eef0f3;}
+.concl:last-child{border-bottom:none;}
+.concl .no{flex:none;width:26px;height:26px;border-radius:50%;background:#fff4ec;color:#ff6b1a;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.concl h3{font-size:14.5px;font-weight:800;margin-bottom:7px;line-height:1.5;}
+.concl p{font-size:13px;color:#5b6270;margin-bottom:7px;}
+.concl p:last-child{margin-bottom:0;}
+.concl p b{color:#1a1d23;}
+.concl .act{background:#fafbfc;border-left:3px solid #ff6b1a;padding:9px 12px;border-radius:0 7px 7px 0;font-size:12.7px;color:#3f4653;}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:4px;}
+thead th{background:#fafbfc;color:#7a8290;font-weight:700;font-size:11px;letter-spacing:.3px;padding:9px 8px;text-align:right;border-bottom:2px solid #eef0f3;white-space:nowrap;}
+thead th:first-child{text-align:left;}
+tbody td{padding:10px 8px;text-align:right;border-bottom:1px solid #f4f5f7;font-variant-numeric:tabular-nums;vertical-align:middle;}
+tbody td:first-child{text-align:left;font-weight:600;white-space:nowrap;}
+tbody tr:hover{background:#fafbfc;}
+tbody tr:last-child td{border-bottom:none;}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:5px;letter-spacing:.2px;}
+.tag.ad{background:#fff1e8;color:#d95300;}
+.tag.org{background:#eef6ff;color:#1f6feb;}
+.tag.bad{background:#fdecec;color:#c02626;}
+.tag.ok{background:#e9f7f0;color:#04794a;}
+.risk li{font-size:13px;color:#4b5563;margin:9px 0 9px 18px;}
+.risk li b{color:#1a1d23;}
+.foot{text-align:center;font-size:11.5px;color:#9aa1ad;padding:18px 0 0;line-height:1.9;}
+@media (max-width:820px){
+  .kpis{grid-template-columns:repeat(2,1fr);}
+  table{font-size:11.5px;}
+  .card{padding:18px 16px;}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ① 头部 -->
+  <div class="top">
+    <h1>四平台内容复盘 · 示例周期
+      <small>8 条内容 · 抖音 / 小红书 / 视频号 / B站　｜　数据截至 2026-11-30 23:59（导出时点）</small>
+    </h1>
+    <div class="meta">
+      <div>账号：<b>示例账号</b></div>
+      <div>周期：<b>11/17 — 11/30（14 天）</b></div>
+      <div>重叠上周：<b>11/17 — 11/23</b></div>
+      <div>商单：<b>1 单</b></div>
+    </div>
+    <div class="summary">
+      <b>一句话总评：</b>本期量能集中在两条布局类长内容上，短条系列整体在前 5 秒失守；商单一条有播放无转化，属买量，不进账号战绩。
+    </div>
+  </div>
+
+  <!-- ② KPI 行 -->
+  <div class="kpis">
+    <div class="kpi"><div class="lab">抖音播放</div><div class="val">196,839</div><div class="dim">含商单 <b>126,568</b> · 自然 70,271</div></div>
+    <div class="kpi"><div class="lab">小红书观看</div><div class="val">14,388</div><div class="dim">曝光 76,906 · 点击率 <b>18.7%</b></div></div>
+    <div class="kpi"><div class="lab">视频号播放</div><div class="val">14,603</div><div class="dim">关注 <b>+36</b></div></div>
+    <div class="kpi"><div class="lab">B站播放</div><div class="val">11,496</div><div class="dim">涨粉 <b>+30</b></div></div>
+    <div class="kpi"><div class="lab">四平台合计</div><div class="val orange">237,326</div><div class="dim">8 条 · 14 天 ≈ <b>4.0 条/周</b></div></div>
+  </div>
+
+  <!-- ③ 结论区 -->
+  <div class="card">
+    <h2><span class="bar"></span>五条结论（每条都能回查到下面明细表某一行）</h2>
+    <div class="desc">按重要性排。数字全部来自本轮导出，账龄已标注，跨账龄不做直接横比。</div>
+
+    <div class="concl"><div class="no">1</div><div>
+      <h3>🔴 短条系列整体在"前 5 秒"失守，不是选题问题</h3>
+      <p><b>【证据】</b>4 条短条 5s 完播 <b>18.0% — 23.0%</b>（均 ~20%）、平均播放 <b>7.5—12.5 秒</b>；同窗口 4 条长内容 <b>30.2% — 40.6%</b>、<b>12.7—36.3 秒</b>。开头留存只有长内容的一半（见下表「5s完播」列，账龄 0-6 天组）。</p>
+      <p><b>【归因】</b>两条线同账号、同周期、同推荐池环境，体裁内差距稳定存在，排除推荐池波动；短条开头是"先讲背景"，长内容是"先说结论"，所以留人差一倍。</p>
+      <p class="act"><b>【动作】</b>短条系列全部改为结论前置（前 3 秒给判断，背景挪到 15 秒后）。改版前先落预备判据：主判据 5s 完播，基线 18.0%—23.0%（均 ~20%），<b>达标 ≥28%</b>；次判据 平均播放时长，基线 7.5—12.5s，<b>达标 ≥15s</b>；<b>播放量不作判据</b>（推荐池决定，是噪音）。</p>
+    </div></div>
+
+    <div class="concl"><div class="no">2</div><div>
+      <h3>主卧布局本期唯一四平台全头部样本</h3>
+      <p><b>【证据】</b>抖音 <b>10,654</b>（龄 6）／B站 3,455／视频号 3,206／小红书观看 2,630（曝光 8,573）。质量指标三项全场第一：5s 完播 <b>44.95%</b>、封面点击 <b>15.7%</b>、主页访问 <b>142</b>。</p>
+      <p><b>【归因】</b>它是布局类大内容，能给出多种方案对比。与上期"家具配色"同属"可对照"型，说明这类内容是跨平台通吃能力最强的一档（见下表「同账龄」组，倍差 2.3× 为最低）。</p>
+      <p class="act"><b>【动作】</b>下周排期优先再切一条同类（空间布局 × 多种方案对比）；封面公式延用其 15.7% 那张的构图。</p>
+    </div></div>
+
+    <div class="concl"><div class="no">3</div><div>
+      <h3>🟡 花洒是本期最大异常，问题在前两秒</h3>
+      <p><b>【证据】</b>5s 完播 <b>14.96%</b>（全场最低，次低 20.43%）、2 秒跳出 <b>64.8%</b>（全场最高）、平均播放 <b>7.0 秒</b>——2.7 分钟的视频平均只看 7 秒。四平台同步都弱：抖音 7,830／小红书 314／视频号 630／B站 371。</p>
+      <p><b>【归因】</b>同体裁（避坑）的风扇灯 5s 完播 38.68%、均时 19.9 秒，差一倍以上，排除选题与平台因素，<b>是开头把人赶走了</b>。</p>
+      <p class="act"><b>【动作】</b>重剪前 3 秒，A/B 两版各发一次（同体裁不同平台位），不用它做选题结论。</p>
+    </div></div>
+
+    <div class="concl"><div class="no">4</div><div>
+      <h3>同一条内容抖音能跑、小红书连曝光都拿不到</h3>
+      <p><b>【证据】</b>"小材料清单"抖音 <b>18,442</b>／小红书观看 <b>298</b>（曝光仅 1,530，点击率 19.5% 并不差）。<b>点击率不低而曝光极低</b>，说明不是封面问题，是没进流量池。</p>
+      <p><b>【归因】</b>小红书 CES ＝ 赞1 藏1 评4 转4 关注8，该条评论与收藏都偏低，第一层流量池没跑过阈值就停推；抖音是慢推流，靠完播与收藏可以慢热。</p>
+      <p class="act"><b>【动作】</b>此类"清单型"内容首发抖音，小红书改为"决策型"改写（加"该不该"，减"清单罗列"）后再投；一条内容不要在两平台用同一个标题。</p>
+    </div></div>
+
+    <div class="concl"><div class="no">5</div><div>
+      <h3>🟡 商单一条是"有播放没转化"，属买量，不进账号战绩</h3>
+      <p><b>【证据】</b>播放 4,167 → 126,568（<b>+2937%</b>），但 5s 完播 21.7% → <b>6.5%</b>、均时 19.9s → <b>4.0s</b>、2s 跳出 <b>72.1%</b>、涨粉效率 <b>1.2 粉/万</b>（自然内容 15.4 粉/万，差 12.8 倍）。</p>
+      <p><b>【归因】</b>先核过品牌话题确认是商单（不是自然内容爆量），再套异常判据：播放暴涨＋5s 完播 &lt;15%＋均时 &lt;8 秒 → 但不是"平台异常推送"，<b>是品牌投流买来的泛流量</b>。同期另一条商单 19.6 万播放但 5s 完播 42.6%、均时 13.3 秒，那是真人看的真爆量。</p>
+      <p class="act"><b>【动作】</b>本单从账号健康度剔除，单独写一份给品牌方：曝光达标、转化未达标，建议下期要求定向人群或前 3 秒加钩子。下期商单主发小红书（该平台商单 45.5 vs 自然 47.1 粉/万，几乎无差，能成粉）。</p>
+    </div></div>
+  </div>
+
+  <!-- ④ 块1 同账龄横向对照 -->
+  <div class="card">
+    <h2><span class="bar"></span>同账龄横向对照（跨账龄不比绝对值）</h2>
+    <div class="desc">按账龄分组，组内比绝对值，组间只比效率。账龄 ＝ 导出日 − 发布日。</div>
+    <table>
+      <thead><tr><th>账龄组</th><th>条数</th><th>播放中位</th><th>5s完播中位</th><th>涨粉合计</th><th>粉/万</th><th>代表条目</th></tr></thead>
+      <tbody>
+        <tr><td>0-6 天</td><td>4</td><td>9,240</td><td>26.4%</td><td>+42</td><td>11.4</td><td><span class="tag org">自然</span> 主卧布局</td></tr>
+        <tr><td>7-13 天</td><td>3</td><td>14,880</td><td>22.1%</td><td>+51</td><td>11.4</td><td><span class="tag org">自然</span> 选床</td></tr>
+        <tr><td>14 天+</td><td>1</td><td>19,600</td><td>42.6%</td><td>+23</td><td>1.2</td><td><span class="tag ad">商单</span> 品牌 A</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ④ 块4 开头生死线 -->
+  <div class="card">
+    <h2><span class="bar"></span>开头生死线 · 5s 完播与均时</h2>
+    <div class="desc">判据：5s 完播 &lt;15% 且均时 &lt;8 秒 ＝ 开头严重失效；同体裁内差 1 倍以上 → 定位到前 5 秒。</div>
+    <table>
+      <thead><tr><th>内容</th><th>体裁</th><th>5s完播</th><th>2s跳出</th><th>均时</th><th>时长</th><th>定性</th></tr></thead>
+      <tbody>
+        <tr><td>主卧布局</td><td>长内容</td><td class="green">44.95%</td><td>18.2%</td><td class="green">26.4s</td><td>4:12</td><td><span class="tag ok">优</span></td></tr>
+        <tr><td>风扇灯</td><td>短条</td><td class="green">38.68%</td><td>22.0%</td><td>19.9s</td><td>2:40</td><td><span class="tag ok">优</span></td></tr>
+        <tr><td>选床</td><td>长内容</td><td>30.20%</td><td>31.4%</td><td>15.8s</td><td>3:50</td><td><span class="tag org">正常</span></td></tr>
+        <tr><td>花洒</td><td>短条</td><td class="red">14.96%</td><td class="red">64.8%</td><td class="red">7.0s</td><td>2:42</td><td><span class="tag bad">失效</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ④ 块6 粉转效率 -->
+  <div class="card">
+    <h2><span class="bar"></span>粉丝转化效率 · 每万播放带来多少粉</h2>
+    <div class="desc">商单与自然分开算，平台分开算。平台间差 &gt;3 倍 ＝ 该平台适合曝光不适合沉淀；平台内商单与自然差 &gt;3 倍 ＝ 该平台商单要单列。</div>
+    <table>
+      <thead><tr><th>平台</th><th>播放/观看（自然）</th><th>涨粉（自然）</th><th>粉/万（自然）</th><th>粉/万（商单）</th><th>结论</th></tr></thead>
+      <tbody>
+        <tr><td>抖音</td><td>70,271</td><td>+57</td><td class="green">15.4</td><td class="red">1.2</td><td>账号健康度剔商单</td></tr>
+        <tr><td>小红书</td><td>14,388</td><td>+38</td><td>47.1</td><td>45.5</td><td><span class="tag ok">商单能成粉，不用剔</span></td></tr>
+        <tr><td>视频号</td><td>14,603</td><td>+36</td><td>24.7</td><td>—</td><td>信任转化</td></tr>
+        <tr><td>B站</td><td>11,496</td><td>+30</td><td>26.1</td><td>—</td><td>深度沉淀</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ④ 块7 上期结论复核 -->
+  <div class="card">
+    <h2><span class="bar"></span>上期结论复核 · 两个快照做差</h2>
+    <div class="desc">上快照（发布后 0-6 天）× 本快照（12-18 天）。看"完成度"：5-6 天时已占最终 80% 以上 ＝ 已定型。</div>
+    <table>
+      <thead><tr><th>内容</th><th>上快照</th><th>本快照</th><th>增幅</th><th>上快照占最终</th><th>定性</th></tr></thead>
+      <tbody>
+        <tr><td>内容 A</td><td>1,240</td><td>8,900</td><td class="green">+618%</td><td>16%</td><td>有二次放量潜力</td></tr>
+        <tr><td>内容 B</td><td>6,800</td><td>8,300</td><td>+22%</td><td class="gray">82%</td><td>第 6 天已定型</td></tr>
+        <tr><td>内容 C</td><td>7,900</td><td>8,150</td><td>+3%</td><td class="gray">97%</td><td>第 6 天已定型</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12.7px;color:#5b6270;margin-top:14px;padding:11px 14px;background:#fafbfc;border-left:3px solid #ff6b1a;border-radius:0 7px 7px 0;">
+      <b>上期结论「长尾断崖在第 12 天」要改：</b>本期 8 天做差增幅中位仅 +11.5%（上期为 +234.9%），差别不在窗口，在内容属性。<b>修正判据：普通内容第 6 天定型；带观点、带对错判断的内容才会在 4-12 天被二次放量。</b>
+    </p>
+  </div>
+
+  <!-- ④ 块8 商单专项 -->
+  <div class="card">
+    <h2><span class="bar"></span>商单专项（不混进账号健康度）</h2>
+    <div class="desc">每单 KPI 单列，给品牌方的素材从这里出。</div>
+    <table>
+      <thead><tr><th>商单</th><th>平台</th><th>播放</th><th>5s完播</th><th>均时</th><th>收藏</th><th>涨粉</th><th>是否投流</th></tr></thead>
+      <tbody>
+        <tr><td>品牌 A · 净化设备</td><td>抖音</td><td>126,568</td><td class="red">6.5%</td><td class="red">4.0s</td><td>142</td><td>+15</td><td><span class="tag bad">疑似买量</span></td></tr>
+        <tr><td>品牌 B · 卫浴</td><td>小红书</td><td>196,400</td><td class="green">42.6%</td><td class="green">13.3s</td><td>1,280</td><td>+23</td><td><span class="tag ok">自然爆量</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ⑤ 风险区 -->
+  <div class="card risk">
+    <h2><span class="bar"></span>风险与待确认</h2>
+    <div class="desc">缺口不可怕，藏缺口才可怕。每条写明影响哪条结论。</div>
+    <ul>
+      <li><b>商单"是否投流"未确认</b>（是否买过平台加热工具）→ 影响结论 5 的性质判定。若确认无投流，则它要改判为"平台异常推送"。</li>
+      <li><b>视频号缺 11/24 之后的关注者数据</b> → 影响块 6 视频号粉/万，暂用上一快照估算，已标注。</li>
+      <li><b>本期未标"是否在平台扶持期"</b> → 结论 1 的改版判据要扣除扶持变量后再比。</li>
+      <li><b>待拍板：</b>短条系列是否整体改开头（涉及 4 条已排内容重剪，约 4-6 小时）。</li>
+    </ul>
+  </div>
+
+  <div class="foot">
+    示例看板 · 数据为构造值，仅用于说明结构 ｜ 结构来自 content-data-review<br>
+    用法：改用你自己的数据，保留结构与判据；判据阈值第一轮要自己校准。
+  </div>
+
+</div>
+</body>
+</html>

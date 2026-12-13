@@ -1,0 +1,4 @@
+# Keep every line ending LF on all platforms.
+# Without this, cloning on Windows silently rewrites the files to CRLF,
+# and the checksums stop matching what the author reviewed.
+* text=auto eol=lf

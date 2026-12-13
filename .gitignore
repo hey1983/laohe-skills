@@ -1,0 +1,6 @@
+# 本地临时文件，不进仓库
+_原件备份/
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
